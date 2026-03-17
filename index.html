@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطبعة روعة التصاميم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="logo-placeholder" id="logo-placeholder">
+                    <i class="fas fa-print"></i>
+                </div>
+                <span class="brand-name">مطبعة روعة التصاميم</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active" data-page="home">الرئيسية</a></li>
+                <li><a href="#products" class="nav-link" data-page="products">منتجاتنا</a></li>
+                <li><a href="#why-us" class="nav-link" data-page="why-us">لماذا نحن</a></li>
+                <li><a href="#about" class="nav-link" data-page="about">من نحن</a></li>
+                <li><a href="#contact" class="nav-link" data-page="contact">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===================== الصفحة الرئيسية ===================== -->
+    <section id="home" class="page-section hero-section">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">طباعة احترافية من الفكرة إلى التسليم</h1>
+            <p class="hero-subtitle">نطبع كل ما تحتاجه لعملك — بجودة عالية وتسليم سريع من الدمام</p>
+            <div class="hero-services">
+                <span>كروت شخصية</span>
+                <span class="dot">·</span>
+                <span>بروشورات</span>
+                <span class="dot">·</span>
+                <span>لوحات إعلانية</span>
+                <span class="dot">·</span>
+                <span>فواتير</span>
+                <span class="dot">·</span>
+                <span>دعوات فاخرة</span>
+                <span class="dot">·</span>
+                <span>رول أب</span>
+                <span class="dot">·</span>
+                <span>ستيكرات</span>
+                <span class="dot">·</span>
+                <span>يافطات</span>
+                <span class="dot">·</span>
+                <span>وأكثر</span>
+            </div>
+            <a href="#products" class="hero-cta">تصفح منتجاتنا</a>
+        </div>
+
+        <!-- Counters -->
+        <div class="counters-section">
+            <div class="counter-item">
+                <div class="counter-frame">
+                    <span class="counter-number" data-target="100">0</span>
+                    <span class="counter-plus">+</span>
+                </div>
+                <p class="counter-label">عميل راضٍ</p>
+            </div>
+            <div class="counter-item">
+                <div class="counter-frame">
+                    <span class="counter-number" data-target="5">0</span>
+                    <span class="counter-plus">+</span>
+                </div>
+                <p class="counter-label">سنوات خبرة</p>
+            </div>
+            <div class="counter-item">
+                <div class="counter-frame">
+                    <span class="counter-number" data-target="2">0</span>
+                    <span class="counter-label-inline">دقيقة</span>
+                </div>
+                <p class="counter-label">متوسط وقت الرد</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== صفحة منتجاتنا ===================== -->
+    <section id="products" class="page-section products-section">
+        <div class="section-container">
+            <div class="products-header">
+                <h2 class="section-title">حلول طباعة متكاملة لكل احتياجاتك</h2>
+                <p class="section-subtitle">تصفح مجموعتنا الواسعة من الخدمات المصممة لترتقي بعلامتك التجارية. من الأساسيات التجارية إلى الحملات التسويقية الكبرى، نحن هنا لنحقق رؤيتك</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="commercial">المطبوعات التجارية</button>
+                <button class="tab-btn" data-category="marketing">المطبوعات التسويقية</button>
+                <button class="tab-btn" data-category="promotional">الدعائية والهدايا</button>
+                <button class="tab-btn" data-category="packaging">التعبئة والتغليف</button>
+                <button class="tab-btn" data-category="events">مطبوعات المناسبات</button>
+                <button class="tab-btn" data-category="outdoor">المطبوعات الخارجية</button>
+            </div>
+
+            <!-- القسم 1: المطبوعات التجارية -->
+            <div class="product-category" id="cat-commercial">
+                <div class="category-title-wrapper">
+                    <h3 class="category-title">المطبوعات التجارية</h3>
+                    <div class="title-decoration">
+                        <span class="line-gold"></span>
+                        <span class="line-beige"></span>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">كروت شخصية</h4>
+                            <p class="card-desc">اترك انطباعاً لا يُنسى. كروت فاخرة بتصاميم مخصصة تعكس احترافية علامتك التجارية</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D9%83%D8%B1%D9%88%D8%AA%20%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">ورق مراسلات</h4>
+                            <p class="card-desc">أضف لمسة رسمية لمراسلاتك. تصميم أنيق يعزز ثقة عملائك ويبرز هويتك</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D9%88%D8%B1%D9%82%20%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">مظاريف</h4>
+                            <p class="card-desc">أول انطباع يدوم. مظاريف مطبوعة بشعارك تضمن وصول رسالتك بأناقة واحترافية</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D9%85%D8%B8%D8%A7%D8%B1%D9%8A%D9%81.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">فواتير وسندات</h4>
+                            <p class="card-desc">نظم معاملاتك المالية بدفاتر وسندات مصممة خصيصاً لتسهيل أعمالك</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D9%81%D9%88%D8%A7%D8%AA%D9%8A%D8%B1%20%D9%88%D8%B3%D9%86%D8%AF%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم 2: المطبوعات التسويقية -->
+            <div class="product-category" id="cat-marketing">
+                <div class="category-title-wrapper">
+                    <h3 class="category-title">المطبوعات التسويقية</h3>
+                    <div class="title-decoration">
+                        <span class="line-gold"></span>
+                        <span class="line-beige"></span>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">بروشورات وفلايرز</h4>
+                            <p class="card-desc">صل برسالتك التسويقية مباشرة إلى يد عميلك. تصاميم جذابة توصل فكرتك بوضوح</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D8%A8%D8%B1%D9%88%D8%B4%D9%88%D8%B1%D8%A7%D8%AA%20%D9%88%D9%81%D9%84%D8%A7%D9%8A%D8%B1%D8%B2.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">كتالوجات</h4>
+                            <p class="card-desc">اعرض منتجاتك بأناقة. كتالوجات عالية الجودة تبرز جمال وتفاصيل ما تقدمه</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D9%83%D8%AA%D8%A7%D9%84%D9%88%D8%AC%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">رول أب وستاندات</h4>
+                            <p class="card-desc">كن محط الأنظار في المعارض والفعاليات. حلول عرض احترافية وسهلة التركيب</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D8%B1%D9%88%D9%84%20%D8%A3%D8%A8%20%D9%88%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">ستيكرات ولاصقات</h4>
+                            <p class="card-desc">لمسة إبداعية لكل شيء. ستيكرات عالية الجودة بأي شكل وحجم لتلصقها أينما تريد</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%AA%D9%83%3A%20%D8%B3%D8%AA%D9%8A%D9%83%D8%B1%D8%A7%D8%AA%20%D9%88%D9%84%D8%A7%D8%B5%D9%82%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم 3: الدعائية والهدايا -->
+            <div class="product-category" id="cat-promotional">
+                <div class="category-title-wrapper">
+                    <h3 class="category-title">الدعائية والهدايا</h3>
+                    <div class="title-decoration">
+                        <span class="line-gold"></span>
+                        <span class="line-beige"></span>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">أجندات وتقاويم</h4>
+                            <p class="card-desc">اجعل علامتك التجارية جزءاً من يوم عملائك. هدايا عملية وأنيقة تدوم طول العام</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A3%D8%AC%D9%86%D8%AF%D8%A7%D8%AA%20%D9%88%D8%AA%D9%82%D8%A7%D9%88%D9%8A%D9%85.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">دفاتر ملاحظات</h4>
+                            <p class="card-desc">هدايا دعائية مفيدة. دفاتر ملاحظات لاصقة بشعارك لتبقى في ذهن عملائك دائماً</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%AF%D9%81%D8%A7%D8%AA%D8%B1%20%D9%85%D9%84%D8%A7%D8%AD%D8%B8%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">أكياس ورقية</h4>
+                            <p class="card-desc">حول عملائك إلى سفراء لعلامتك التجارية. أكياس ورقية فاخرة بتصميم خاص</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A3%D9%83%D9%8A%D8%A7%D8%B3%20%D9%88%D8%B1%D9%82%D9%8A%D8%A9.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم 4: التعبئة والتغليف -->
+            <div class="product-category" id="cat-packaging">
+                <div class="category-title-wrapper">
+                    <h3 class="category-title">التعبئة والتغليف</h3>
+                    <div class="title-decoration">
+                        <span class="line-gold"></span>
+                        <span class="line-beige"></span>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">علب كرتون</h4>
+                            <p class="card-desc">تغليف يحمي منتجاتك ويعزز قيمته. حلول تغليف مبتكرة ومخصصة تناسب جميع المنتجات</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B9%D9%84%D8%A8%20%D9%83%D8%B1%D8%AA%D9%88%D9%86.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">أكمام أكواب</h4>
+                            <p class="card-desc">لمسة احترافية لمقهاك أو مطعمك. أكمام أكواب مطبوعة تبرز علامتك مع كل رشفة</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A3%D9%83%D9%85%D8%A7%D9%85%20%D8%A3%D9%83%D9%88%D8%A7%D8%A8.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">ورق تغليف</h4>
+                            <p class="card-desc">اجعل فتح الهدايا تجربة لا تنسى. ورق تغليف مخصص يضيف قيمة وفخامة لمنتجاتك</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%88%D8%B1%D9%82%20%D8%AA%D8%BA%D9%84%D9%8A%D9%81.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم 5: مطبوعات المناسبات -->
+            <div class="product-category" id="cat-events">
+                <div class="category-title-wrapper">
+                    <h3 class="category-title">مطبوعات المناسبات</h3>
+                    <div class="title-decoration">
+                        <span class="line-gold"></span>
+                        <span class="line-beige"></span>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">دعوات فاخرة</h4>
+                            <p class="card-desc">لكل مناسبة خاصة دعوة استثنائية. نصمم ونطبع دعوات تليق بجمال لحظاتكم</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%AF%D8%B9%D9%88%D8%A7%D8%AA%20%D9%81%D8%A7%D8%AE%D8%B1%D8%A9.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">كروت معايدة وشكر</h4>
+                            <p class="card-desc">عبر عن مشاعرك بأناقة. كروت مصممة خصيصاً لتشارك بها فرحتك أو أمنياتك</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%83%D8%B1%D9%88%D8%AA%20%D9%85%D8%B9%D8%A7%D9%8A%D8%AF%D8%A9%20%D9%88%D8%B4%D9%83%D8%B1.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">شهادات تقدير</h4>
+                            <p class="card-desc">قدر الإنجازات بشهادات تليق بها. طباعة فاخرة ومواد عالية الجودة للتقدير والتحفيز</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%AA%D9%82%D8%AF%D9%8A%D8%B1.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- القسم 6: المطبوعات الخارجية -->
+            <div class="product-category" id="cat-outdoor">
+                <div class="category-title-wrapper">
+                    <h3 class="category-title">المطبوعات الخارجية</h3>
+                    <div class="title-decoration">
+                        <span class="line-gold"></span>
+                        <span class="line-beige"></span>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">لوحات إعلانية</h4>
+                            <p class="card-desc">إعلانك بحجم كبير ورؤية أوضح. لوحات مقاومة للعوامل الجوية بجودة طباعة فائقة</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">لافتات محلات</h4>
+                            <p class="card-desc">واجهة محلك هي هويتك. لافتات مضيئة وعادية بتصاميم مميزة تجذب العملاء</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D9%84%D8%A7%D9%81%D8%AA%D8%A7%D8%AA%20%D9%85%D8%AD%D9%84%D8%A7%D8%AA.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="card-image-wrapper">
+                            <div class="card-image-placeholder"></div>
+                        </div>
+                        <div class="card-content">
+                            <h4 class="card-title">بنرات كبيرة</h4>
+                            <p class="card-desc">للتغطية الشاملة في الفعاليات والمواقع. بنرات قماشية وبلاستيكية بأعلى دقة ألوان</p>
+                            <a href="https://wa.me/966509465567?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D9%88%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A9%3A%20%D8%A8%D9%86%D8%B1%D8%A7%D8%AA%20%D9%83%D8%A8%D9%8A%D8%B1%D8%A9.%20%D8%A3%D8%B1%D8%AC%D9%88%20%D8%AA%D8%B2%D9%88%D9%8A%D8%AF%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84." class="card-btn" target="_blank" rel="noopener">اطلب الان</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== صفحة لماذا نحن ===================== -->
+    <section id="why-us" class="page-section why-us-section">
+        <div class="section-container">
+            <h2 class="section-title">الجودة، الإبداع، الالتزام</h2>
+            <div class="title-decoration center-decoration">
+                <span class="line-gold"></span>
+                <span class="line-beige"></span>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="feature-title">جودة لا مثيل لها</h3>
+                    <p class="feature-desc">نستخدم أجود المواد وأحدث تقنيات الطباعة لضمان نتائج تفوق توقعاتك. كل منتج يمر بمراحل فحص دقيقة قبل التسليم لنضمن لك أعلى مستوى من الجودة والإتقان.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3 class="feature-title">تصاميم إبداعية</h3>
+                    <p class="feature-desc">فريقنا المختص يساعدك على تحويل أفكارك إلى تصاميم مبتكرة وجذابة. نعمل معك خطوة بخطوة لنصل إلى التصميم الذي يعبر عن هويتك ويلفت الأنظار.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title">الالتزام بالمواعيد</h3>
+                    <p class="feature-desc">نقدر وقتك، ونلتزم بتسليم طلباتك في المواعيد المحددة دون أي تأخير. نخطط لكل مشروع بعناية لنضمن أن يصلك في الوقت المناسب وبالجودة المطلوبة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== صفحة من نحن ===================== -->
+    <section id="about" class="page-section about-section">
+        <div class="section-container">
+            <h2 class="section-title">مطبعتك الموثوقة في الدمام</h2>
+            <div class="title-decoration center-decoration">
+                <span class="line-gold"></span>
+                <span class="line-beige"></span>
+            </div>
+            <div class="about-intro">
+                <p>نحن في مطبعة روعة التصاميم نؤمن بأن كل مطبوعة هي انعكاس لهوية عملائنا. منذ تأسيسنا، ونحن نسعى لتقديم خدمات طباعة استثنائية تجمع بين الجودة العالية والأسعار المنافسة.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="about-card-title">دقة في التنفيذ</h3>
+                    <p class="about-card-desc">نحرص على كل تفصيلة في طلبك من الألوان إلى جودة الورق حتى تصلك بالشكل الأمثل. نراجع كل خطوة لنضمن أن النتيجة النهائية تطابق رؤيتك تماماً.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="about-card-title">سرعة التسليم</h3>
+                    <p class="about-card-desc">نعمل بسرعة عالية بدون تأخير. حياة عملك لا تنتظر، ونحن نعرف ذلك. لذلك نوفر خيارات تسليم مرنة تناسب جدولك الزمني.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="about-card-title">خدمة متميزة</h3>
+                    <p class="about-card-desc">فريق متخصص جاهز للرد فوراً وتقديم أفضل الحلول المناسبة لاحتياجاتك. نستمع لمتطلباتك ونقدم لك الاستشارة المهنية لتحقيق أفضل النتائج.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== صفحة تواصل معنا ===================== -->
+    <section id="contact" class="page-section contact-section">
+        <div class="section-container">
+            <div class="contact-header">
+                <div class="contact-logo-placeholder">
+                    <i class="fas fa-print"></i>
+                </div>
+                <h2 class="contact-brand-name">روعة التصاميم</h2>
+                <p class="contact-tagline">ضمان الجودة، تسليم سريع، رد فوري</p>
+            </div>
+
+            <div class="contact-info-grid">
+                <div class="contact-info-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>موقعنا</h4>
+                        <p>الدمام، شارع المستشفى</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>اتصل بنا</h4>
+                        <p dir="ltr">+966 53 044 1994</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <div class="contact-text">
+                        <h4>واتساب</h4>
+                        <p dir="ltr">+966 50 946 5567</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3576.123456789!2d50.1!3d26.43!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDI1JzQ4LjAiTiA1MMKwMDYnMDAuMCJF!5e0!3m2!1sar!2ssa!4v1234567890"
+                    width="100%" height="350" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <a href="https://maps.google.com/?q=26.43,50.1" target="_blank" rel="noopener" class="map-link">
+                    <i class="fas fa-external-link-alt"></i> فتح في خرائط جوجل
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <p>جميع الحقوق محفوظة © 2026 مطبعة روعة التصاميم</p>
+        </footer>
+    </section>
+
+    <!-- ===================== Sticky Buttons ===================== -->
+    <div class="sticky-buttons">
+        <a href="https://wa.me/966509465567" class="sticky-whatsapp" target="_blank" rel="noopener" aria-label="واتساب">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+966530441994" class="sticky-call" aria-label="اتصل بنا">
+            <i class="fas fa-phone-alt"></i>
+            <span>اتصل بنا</span>
+        </a>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
